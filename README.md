@@ -2,7 +2,7 @@
 
 A small SQLite project that stores Laos's monthly inflation for January to November 2026 and answers five questions an analyst would ask.
 
-**Data:** Lao Statistics Bureau, year-on-year CPI inflation, as reported by KPL, Vientiane Times and The Star.
+**Data:** Bank of the Lao PDR monthly inflation (year-on-year), via Trading Economics, cross-checked with KPL.
 **How to run:** Open `Lao_Inflation_2026_Project.sql` in DB Browser for SQLite (Execute SQL tab) or sqliteonline.com, and run it.
 
 ## Results
