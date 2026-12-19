@@ -1,6 +1,6 @@
 # Kip Exchange Rate Tracker (SQL), in progress
 
-This project tracks the Lao kip against the US dollar and Thai baht, and compare exchange-rate moves with Lao PDR inflation.
+This project tracks the Lao kip against the US dollar and Thai baht, and compares exchange-rate moves with Lao PDR inflation.
 
 ## Questions it will answer
 - How much has the kip moved against USD and THB over the past year? 
