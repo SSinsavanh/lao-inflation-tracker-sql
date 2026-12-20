@@ -1,4 +1,4 @@
-*In progress*
+*In progress. Result will be posted soon :)*
 
 # December 2026 Inflation Nowcast (SQL)
 
