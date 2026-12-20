@@ -1,5 +1,5 @@
 -- Lao PDR Inflation Tracker, January to November 2026
--- Data: Lao Statistics Bureau monthly CPI, year-on-year
+-- Data: Bank of the Lao PDR monthly inflation (year-on-year), via Trading Economics, cross-checked with KPL
 
 -- STEP 1: Create the table
 DROP TABLE IF EXISTS inflation_monthly;
