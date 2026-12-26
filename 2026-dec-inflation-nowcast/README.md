@@ -17,7 +17,7 @@ Financial models in kip depend on an inflation assumption. This project tests ho
 *Headline prediction:** December 2026 inflation of about 7.73%.
 
 ## Context
-For a wider view, the Asian Development Bank's *Asian Development Outlook (December 2026)* projects average inflation of 8.0% for 2026. ADB's outlook covers the full year and the broader economy, while this exercise estimate a single month from the latest published figure, so the two answer different questions. 
+For a wider view, the Asian Development Bank's *Asian Development Outlook (December 2026)* projects average inflation of 8.0% for 2026. ADB's outlook forecasts the full-year average and draws on broader factors such as energy prices, while this exercise estimates a single month using only past monthly inflation, so the two answer different questions. 
 
 If December comes in near my headline estimate of 7.73%, the 2026 average would be about 7.82%, broadly in line with ADB's outlook.
 
