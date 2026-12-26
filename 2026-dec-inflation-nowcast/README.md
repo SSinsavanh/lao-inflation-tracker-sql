@@ -26,6 +26,6 @@ If December comes in near my headline estimate of 7.73%, the 2026 average would 
 
 **Data:** Bank of the Lao PDR monthly inflation (year-over-year), via Trading Economics, cross-checked with KPL. Context: ADB, Asiain Development Outlook (December 2026).
 
-**Methods reference:** Hyndman, R. J., & Athanasopoulos, G. (2021). *Forecasting: Principles and Practice* (3rd ed.), Section 5.2 (naive and drift methods). NIST/SEMATECH *e-Handbook of Statistical Methods*, Section 6.4.2.1 (single moving average).
+**Methods reference:** Hyndman, R. J., & Athanasopoulos, G. (2021). *Forecasting: Principles and Practice* (3rd ed.), Section 5.2 (naive and drift methods). NIST *e-Handbook of Statistical Methods*, Section 6.4.2.1 (single moving average).
 
 **SQL concepts used:** `ORDER BY` + `LIMIT`, `AVG() OVER (ROWS BETWEEN...)`, `LAG()`, subquery, `INSERT`.
