@@ -12,7 +12,7 @@ Financial models in kip depend on an inflation assumption. This project tests ho
 |---|---|---|
 | Naive (benchmark) | December = November | 7.70%|
 | 3-month moving average (headline) | Average of Sep, Oct and Nov | 7.73%|
-| Recent trend | November + average monthly change sicne June | 7.76% |
+| Recent trend | November + average monthly change since June | 7.76% |
 
 *Headline prediction:** December 2026 inflation of about 7.73%.
 
@@ -25,5 +25,7 @@ If December comes in near my headline estimate of 7.73%, the 2026 average would 
 *To be added after the official December figure is released: actual value, each method's error, and the final 2026 average.*
 
 **Data:** Bank of the Lao PDR monthly inflation (year-over-year), via Trading Economics, cross-checked with KPL. Context: ADB, Asiain Development Outlook (December 2026).
+
+**Methods reference:** Hyndman, R. J., & Athanasopoulos, G. (2021). *Forecasting: Principles and Practice* (3rd ed.), Section 5.2 (naive and drift methods). NIST/SEMATECH *e-Handbook of Statistical Methods*, Section 6.4.2.1 (single moving average).
 
 **SQL concepts used:** `ORDER BY` + `LIMIT`, `AVG() OVER (ROWS BETWEEN...)`, `LAG()`, subquery, `INSERT`.
