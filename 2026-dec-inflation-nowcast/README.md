@@ -12,7 +12,7 @@ Financial models in kip depend on an inflation assumption. This project tests ho
 |---|---|---|
 | Naive (benchmark) | December = November | 7.70%|
 | 3-month moving average (headline) | Average of Sep, Oct and Nov | 7.73%|
-| Recent trend | November + average monthly change since June | 7.76% |
+| Recent trend, drift (5-month window) | November + average monthly change since June | 7.76% |
 
 *Headline prediction:** December 2026 inflation of about 7.73%.
 
