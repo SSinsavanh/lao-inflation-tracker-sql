@@ -1,27 +1,29 @@
-*In progress. Result will be posted soon :)*
-
 # December 2026 Inflation Nowcast (SQL)
 
-A prediction of Lao PDR's December 2026 year-on-year, made before the official release, using 3 simple forecasting methods in SQL.
+A nowcast (short-term prediction) of Lao PDR's December 2026 year-over-year, made before the official release, using 3 simple forecasting methods in SQL.
+
+*Scope: a short-term SQL exercise using published monthly data, not an economic forecast*.
 
 ## Why
-Financial models in kip depend on an inflation assumption. This project tests how well simple methods predict the next month, and checks ADB's full-year 2026 forecast of 8.0%
+Financial models in kip depend on an inflation assumption. This project tests how well simple methods predict the next month, and places the result alongside ADB's full-year outlook for context. 
 
 ## Methods
 | Method | Idea | Prediction |
 |---|---|---|
-| Naive (benchmark) | December = November | ___%|
-| 3-month moving average (headline) | Average of Sep, Oct and Nov | ___%|
-| Recent trend | November + average monthly change sicne June | ___% |
+| Naive (benchmark) | December = November | 7.70%|
+| 3-month moving average (headline) | Average of Sep, Oct and Nov | 7.73%|
+| Recent trend | November + average monthly change sicne June | 7.76% |
 
-*Headline prediction:** December 2026 inflation of about ___%.
+*Headline prediction:** December 2026 inflation of about 7.73%.
 
-## Check Against ADB
-ADB forecasts 8.0% for the 2026 annual average. With January-November averaging 7.83%, December would need to reach about **9.9%** for the full year to hit **8.0%**. My methods suggest a full-year average of about ___%, slightly below ADB's forecast. 
+## Context
+For a wider view, the Asian Development Bank's *Asian Development Outlook (December 2026)* projects average inflation of 8.0% for 2026. ADB's outlook covers the full year and the broader economy, while this exercise estimate a single month from the latest published figure, so the two answer different questions. 
+
+If December comes in near my headline estimate of 7.73%, the 2026 average would be about 7.82%, broadly in line with ADB's outlook.
 
 ## Results
 *To be added after the official December figure is released: actual value, each method's error, and the final 2026 average.*
 
-**Data:** Bank of the Lao PDR monthly inflation (year-on-year), via Trading Economics, cross-checked with KPL. Forecast: ADB, Asiain Development Outlook (December 2026).
+**Data:** Bank of the Lao PDR monthly inflation (year-over-year), via Trading Economics, cross-checked with KPL. Context: ADB, Asiain Development Outlook (December 2026).
 
-**SQL concepts used:** `ORDER BY` + `LIMIT`, `AVG() OVER (ROWS BETWEEN...)`, `LAG()`.
+**SQL concepts used:** `ORDER BY` + `LIMIT`, `AVG() OVER (ROWS BETWEEN...)`, `LAG()`, subquery, `INSERT`.
